@@ -1,3 +1,9 @@
+> **GoZayaan fork.** This is `segmentio/analytics-ios` **4.1.8** with one change, tagged `4.1.8-gz.1`:
+> `Segment/Classes/SEGReachability.m` no longer has `#import <netinet6/in6.h>`. That import is unused, and
+> under Swift Package Manager (current Xcode SDKs) it fails with "Use of private header from outside its
+> module: 'netinet6/in6.h'". Nothing else differs from upstream. To update: rebase on a newer upstream tag,
+> drop the import again, and tag `<upstream>-gz.N`.
+
 
 **The new [Analytics-Swift](https://github.com/segmentio/analytics-swift) library is now available!**
 
